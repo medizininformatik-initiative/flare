@@ -38,7 +38,7 @@ services:
     depends_on:
       - data-store
   proxy:
-    image: "nginx:1.31.3"
+    image: "nginx:1.31.11"
     volumes:
       - "./nginx.conf:/etc/nginx/nginx.conf"
       - "./proxy.htpasswd:/etc/auth/.htpasswd"
